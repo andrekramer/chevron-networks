@@ -1,5 +1,7 @@
 # chevron-networks
 
+# STATUS: SUPERSEDED
+
 Concept and experiment workspace for Chevron Networks.
 
 ## Layout
